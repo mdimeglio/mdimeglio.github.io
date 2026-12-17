@@ -124,6 +124,19 @@
   ],
   "preprints": [
     {
+      "title": "Connecting independence in model theory and dagger category theory",
+      "authors": [
+        "Mark Kamsma",
+        "Jiří Rosický"
+      ],
+      "links": [
+        {
+          "type": "arXiv",
+          "url": "https://arxiv.org/abs/2612.26758"
+        }
+      ]
+    },
+    {
       "title": "Dagger categories of relations: the equivalence of dilatory dagger categories and epi-regular independence categories",
       "authors": [
         "Chris Heunen",
