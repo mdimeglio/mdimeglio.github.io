@@ -170,6 +170,26 @@
   ],
   "talks": [
     {
+      "title": "Independence is all you need: Composing independence without pushouts",
+      "authors": ["Mark Kamsma", "Jiří Rosický"],
+      "events": [
+        {
+          "event_name": "ItaCa Workshop",
+          "date": "December 2026"
+        }
+      ],
+      "links": [
+        {
+          "type": "Abstract",
+          "url": "https://progetto-itaca.github.io/ItaCa-26/assets/abstracts/final-abstracts/dimeglio.pdf"
+        },
+        {
+          "type": "Slides",
+          "url": "talks/ItaCa-Workshop-2026.pdf"
+        }
+      ]
+    },
+    {
       "title": "Factoring in (the other) pre-Hilbert \\(*\\)-categories",
       "authors": [],
       "events": [
@@ -186,6 +206,10 @@
         {
           "type": "Slides",
           "url": "talks/Octoberfest-2026.pdf"
+        },
+        {
+          "type": "Video",
+          "url" : "https://richardblute.ca/wp-content/uploads/2026/11/day1rec3.mp4"
         }
       ]
     },
